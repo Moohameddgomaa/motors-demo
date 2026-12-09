@@ -1,0 +1,1 @@
+function e(){return{content:[],page:0,size:20,totalElements:0,totalPages:0}}export{e as t};
